@@ -1,0 +1,43 @@
+# Build directories
+build/
+CMakeFiles/
+*.cmake
+CMakeCache.txt
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build artifacts
+*.o
+*.a
+*.so
+*.elf
+*.hex
+*.bin
+
+# CMake outputs
+cmakelists.txt.user*
+
+# Object files
+*.obj
+
+# Executables
+*.exe
+*.app
+
+# Test outputs
+test_results/
+*.log
+
+# MCUXpresso IDE
+.mcuxpressoide_settings
+Debug/
+Release/
+.settings/
+.cproject
+.project
